@@ -382,15 +382,15 @@ export const STRICTLY_BB_COLOR_THEME = getColorTheme({
 });
 
 const colorsStrictlyBb = {
-  backgroundColor: SAFARI_COLOR_THEME.background,
-  progressBarBackgroundColor: SAFARI_COLOR_THEME.progressBar.background,
-  progressBarColor: SAFARI_COLOR_THEME.progressBar.color,
+  backgroundColor: STRICTLY_BB_COLOR_THEME.background,
+  progressBarBackgroundColor: STRICTLY_BB_COLOR_THEME.progressBar.background,
+  progressBarColor: STRICTLY_BB_COLOR_THEME.progressBar.color,
   shadowColor: SAFARI_COLOR_THEME.albumShadow,
-  waveColor: SAFARI_COLOR_THEME.accent,
-  artistColor: SAFARI_COLOR_THEME.song.author,
-  albumNameColor: SAFARI_COLOR_THEME.albumNameColor,
-  songNameColor: SAFARI_COLOR_THEME.song.name,
-  durationColor: SAFARI_COLOR_THEME.song.duration,
+  waveColor: STRICTLY_BB_COLOR_THEME.accent,
+  artistColor: STRICTLY_BB_COLOR_THEME.song.author,
+  albumNameColor: STRICTLY_BB_COLOR_THEME.albumNameColor,
+  songNameColor: STRICTLY_BB_COLOR_THEME.song.name,
+  durationColor: STRICTLY_BB_COLOR_THEME.song.duration,
 };
 
 // ************************************************************************
@@ -1292,7 +1292,27 @@ const ES_WAR_JEIL = {
   coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
   songName: "Es war jeil",
   songArtist: "AAL G. LATTE",
-  songDurationInSeconds: 300 + 10,
+  songDurationInSeconds: 360 + 10,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+const ES_WAR_JEIL_INSTRUMENTAL = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "aalglatte/album-06-strictly-Bb/es-war-jeil__instrumental_BbMajor 2026-04-10 1615.wav",
+  coverImageUrl:
+    "aalglatte/album-06-strictly-Bb/SIMPLY Bb_INSTRUMENTAL Album.jpg",
+  songName: "Es war jeil (Backing Track Bb Major)",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 360 + 10,
   songNr: "STRICTLY Bb",
   visualizer: {
     type: "spectrum" as const,
@@ -1626,6 +1646,7 @@ void SMOOTH;
 
 // album 5: strictly Bb
 void ES_WAR_JEIL;
+void ES_WAR_JEIL_INSTRUMENTAL;
 
 // album: the pinch
 void PINCH_MIDDAY_MAURADERS;
@@ -1715,6 +1736,7 @@ const renders: any[] = [
   // album 6: strictly Bb
   // *********************
   ES_WAR_JEIL,
+  ES_WAR_JEIL_INSTRUMENTAL,
 
   // *********************
   // THE PINCH
