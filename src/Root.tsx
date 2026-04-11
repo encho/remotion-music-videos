@@ -117,7 +117,8 @@ export const RemotionRoot: React.FC = () => {
           // songNr: "Volume 03",
           // songNr: "Semplicemente.",
 
-          songName: "Backing Track G Minor<br/>240411",
+          songName:
+            '<span style="font-size:70px; font-weight:500;">Backing Track G Minor</span><br/><span style="font-size:120px">11 April 2026</span>',
           songArtist: "AAL G. LATTE",
           songDurationInSeconds: 240 + 27,
           songNr: "AALGLATT",

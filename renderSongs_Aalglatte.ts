@@ -1329,7 +1329,8 @@ const SIMPLY_Bb_BACKING_TRACK_260411 = {
   audioFileUrl: "aalglatte/album-06-strictly-Bb/260411 2026-04-11 1708.wav",
   coverImageUrl:
     "aalglatte/album-06-strictly-Bb/SIMPLY Bb_INSTRUMENTAL Album.jpg",
-  songName: "Backing Track G Minor<br/>240411",
+  songName:
+    '<span style="font-size:70px; font-weight:500;">Backing Track G Minor</span><br/><span style="font-size:120px">11 April 2026</span>',
   songArtist: "AAL G. LATTE",
   songDurationInSeconds: 480 + 3,
   songNr: "STRICTLY Bb",
