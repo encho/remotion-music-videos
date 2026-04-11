@@ -90,9 +90,8 @@ export const SongInfo: React.FC<{
           lineHeight: 1,
           marginBottom: 40,
         }}
-      >
-        {songName}
-      </h1>
+        dangerouslySetInnerHTML={{ __html: songName }}
+      />
       <span
         style={{
           fontSize: 40,

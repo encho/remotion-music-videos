@@ -1282,7 +1282,7 @@ const SMOOTH = {
 };
 
 // ************************************************************************
-// album 05: aalglatt
+// album 06: simply Bb
 // ************************************************************************
 const ES_WAR_JEIL = {
   ...colorsStrictlyBb,
@@ -1313,6 +1313,25 @@ const ES_WAR_JEIL_INSTRUMENTAL = {
   songName: "Es war jeil (Backing Track Bb Major)",
   songArtist: "AAL G. LATTE",
   songDurationInSeconds: 360 + 10,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+const SIMPLY_Bb_BACKING_TRACK_260411 = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl: "aalglatte/album-06-strictly-Bb/260411 2026-04-11 1708.wav",
+  coverImageUrl:
+    "aalglatte/album-06-strictly-Bb/SIMPLY Bb_INSTRUMENTAL Album.jpg",
+  songName: "Backing Track G Minor<br/>240411",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 480 + 3,
   songNr: "STRICTLY Bb",
   visualizer: {
     type: "spectrum" as const,
@@ -1647,6 +1666,7 @@ void SMOOTH;
 // album 5: strictly Bb
 void ES_WAR_JEIL;
 void ES_WAR_JEIL_INSTRUMENTAL;
+void SIMPLY_Bb_BACKING_TRACK_260411;
 
 // album: the pinch
 void PINCH_MIDDAY_MAURADERS;
@@ -1735,8 +1755,9 @@ const renders: any[] = [
   // *********************
   // album 6: strictly Bb
   // *********************
-  ES_WAR_JEIL,
-  ES_WAR_JEIL_INSTRUMENTAL,
+  // ES_WAR_JEIL,
+  // ES_WAR_JEIL_INSTRUMENTAL,
+  SIMPLY_Bb_BACKING_TRACK_260411,
 
   // *********************
   // THE PINCH
