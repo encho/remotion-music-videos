@@ -1,5 +1,5 @@
 import chroma from "chroma-js";
-import { getColorTheme } from "../../shared/getColorTheme";
+import { getColorTheme } from "../../shared/getColorTheme.ts";
 
 const SEMPLICEMENTE_ACCENT_COLOR = "#DAD4CB";
 const SEMPLICEMENTE_BACKGROUND_COLOR = "#000000";

@@ -1,5 +1,5 @@
 import chroma from "chroma-js";
-import { getColorTheme } from "../../shared/getColorTheme";
+import { getColorTheme } from "../../shared/getColorTheme.ts";
 
 const STRICTLY_BB_ACCENT_COLOR = "#FEFCAF";
 const STRICTLY_BB_BACKGROUND_COLOR = "#020100";

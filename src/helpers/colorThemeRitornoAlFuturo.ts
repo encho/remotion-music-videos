@@ -1,5 +1,5 @@
 import chroma from "chroma-js";
-import { getColorTheme } from "../../shared/getColorTheme";
+import { getColorTheme } from "../../shared/getColorTheme.ts";
 
 const ACCENT_COLOR = "#FF0092";
 const BACKGROUND_COLOR = "#000000";

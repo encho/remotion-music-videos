@@ -1,78 +1,14 @@
 import { spawn } from "child_process";
-import chroma from "chroma-js";
-import { getColorTheme } from "./shared/getColorTheme.ts";
+import { COLOR_THEME as RITORNO_AL_FUTURO_COLOR_THEME } from "./src/helpers/colorThemeRitornoAlFuturo.ts";
+import { COLOR_THEME as SECOND_THOUGHTS_COLOR_THEME } from "./src/helpers/colorThemeSecondThoughts.ts";
+import { COLOR_THEME as STRICTLY_BB_COLOR_THEME } from "./src/helpers/colorThemeStrictlyBb.ts";
+import { COLOR_THEME as SEMPLICEMENTE_COLOR_THEME } from "./src/helpers/colorThemeSemplicemente.ts";
+import { COLOR_THEME as SAFARI_COLOR_THEME } from "./src/helpers/colorThemeSafari.ts";
 
 type RenderJob = {
   outputFile: string;
   props: any;
 };
-
-// ************************************************************************
-// album 01: RITORNO AL FUTURO colors
-// ************************************************************************
-const RITORNO_AL_FUTURO_ACCENT_COLOR = "#FF0092";
-const RITORNO_AL_FUTURO_BACKGROUND_COLOR = "#000000";
-const RITORNO_AL_FUTURO_FOREGROUND_COLOR = "#ffffff";
-
-// ALBUM NAME
-const RITORNO_AL_FUTURO_ALBUM_NAME_COLOR = chroma(
-  RITORNO_AL_FUTURO_ACCENT_COLOR,
-)
-  .alpha(0.45)
-  .css();
-
-// SONG
-const RITORNO_AL_FUTURO_SONG_NAME_COLOR = chroma(
-  RITORNO_AL_FUTURO_FOREGROUND_COLOR,
-)
-  .alpha(1)
-  .css();
-
-const RITORNO_AL_FUTURO_SONG_AUTHOR_COLOR = chroma(
-  RITORNO_AL_FUTURO_ACCENT_COLOR,
-)
-  .alpha(0.7)
-  .css();
-
-const RITORNO_AL_FUTURO_SONG_DURATION_COLOR = RITORNO_AL_FUTURO_ACCENT_COLOR;
-
-const RITORNO_AL_FUTURO_ACTIVE_SONG_SONG_NAME_COLOR = chroma(
-  RITORNO_AL_FUTURO_ACCENT_COLOR,
-)
-  .mix(RITORNO_AL_FUTURO_BACKGROUND_COLOR, 0.9)
-  .hex();
-
-const RITORNO_AL_FUTURO_ACTIVE_SONG_SONG_AUTHOR_COLOR = chroma(
-  RITORNO_AL_FUTURO_ACCENT_COLOR,
-)
-  .mix(RITORNO_AL_FUTURO_BACKGROUND_COLOR, 0.7)
-  .hex();
-
-const RITORNO_AL_FUTURO_ACTIVE_SONG_SONG_DURATION_COLOR = chroma(
-  RITORNO_AL_FUTURO_ACCENT_COLOR,
-)
-  .mix(RITORNO_AL_FUTURO_BACKGROUND_COLOR, 0.7)
-  .hex();
-
-const RITORNO_AL_FUTURO_ALBUM_BOX_SHADOW_COLOR = chroma(
-  RITORNO_AL_FUTURO_ACCENT_COLOR,
-)
-  .alpha(0.22)
-  .css();
-
-export const RITORNO_AL_FUTURO_COLOR_THEME = getColorTheme({
-  accent: RITORNO_AL_FUTURO_ACCENT_COLOR,
-  background: RITORNO_AL_FUTURO_BACKGROUND_COLOR,
-  songName: RITORNO_AL_FUTURO_SONG_NAME_COLOR,
-  authorName: RITORNO_AL_FUTURO_SONG_AUTHOR_COLOR,
-  duration: RITORNO_AL_FUTURO_SONG_DURATION_COLOR,
-  activeSongName: RITORNO_AL_FUTURO_ACTIVE_SONG_SONG_NAME_COLOR,
-  activeSongAuthor: RITORNO_AL_FUTURO_ACTIVE_SONG_SONG_AUTHOR_COLOR,
-  activeSongDuration: RITORNO_AL_FUTURO_ACTIVE_SONG_SONG_DURATION_COLOR,
-  albumShadow: RITORNO_AL_FUTURO_ALBUM_BOX_SHADOW_COLOR,
-  albumNameColor: RITORNO_AL_FUTURO_ALBUM_NAME_COLOR,
-  waveColor: RITORNO_AL_FUTURO_ACCENT_COLOR,
-});
 
 const colorsRitornoAlFuturo = {
   backgroundColor: RITORNO_AL_FUTURO_COLOR_THEME.background,
@@ -87,68 +23,6 @@ const colorsRitornoAlFuturo = {
   durationColor: RITORNO_AL_FUTURO_COLOR_THEME.song.duration,
 };
 
-// ************************************************************************
-// album 02: SECOND THOUGHTS colors
-// ************************************************************************
-const SECOND_THOUGHTS_ACCENT_COLOR = chroma("#f05122")
-  .darken(0.8)
-  .saturate(-0.7)
-  .hex();
-
-const SECOND_THOUGHTS_BACKGROUND_COLOR = chroma("#f05122")
-  .mix("#000000", 0.97)
-  .hex();
-
-const SECOND_THOUGHTS_ALBUM_NAME_COLOR = chroma(SECOND_THOUGHTS_ACCENT_COLOR)
-  .alpha(0.45)
-  .css();
-
-const SECOND_THOUGHTS_SONG_NAME_COLOR = chroma("#f05122")
-  .darken(0.5)
-  .saturate(0.6)
-  .hex();
-
-const SECOND_THOUGHTS_SONG_AUTHOR_COLOR = chroma(SECOND_THOUGHTS_ACCENT_COLOR)
-  .alpha(1)
-  .css();
-const SECOND_THOUGHTS_SONG_DURATION_COLOR = SECOND_THOUGHTS_ACCENT_COLOR;
-
-const SECOND_THOUGHTS_ACTIVE_SONG_SONG_NAME_COLOR = "#222222";
-
-const SECOND_THOUGHTS_ACTIVE_SONG_SONG_AUTHOR_COLOR = chroma(
-  SECOND_THOUGHTS_ACCENT_COLOR,
-)
-  .mix(SECOND_THOUGHTS_BACKGROUND_COLOR, 0.7)
-  .hex();
-
-const SECOND_THOUGHTS_ACTIVE_SONG_SONG_DURATION_COLOR = chroma(
-  SECOND_THOUGHTS_ACCENT_COLOR,
-)
-  .mix(SECOND_THOUGHTS_BACKGROUND_COLOR, 0.7)
-  .hex();
-
-const SECOND_THOUGHTS_ALBUM_BOX_SHADOW_COLOR = chroma("#f05122")
-  .darken(0.5)
-  .saturate(0.8)
-  .alpha(0.5)
-  .css();
-
-const SECOND_THOUGHTS_WAVE_COLOR = "#FFD166";
-
-export const SECOND_THOUGHTS_COLOR_THEME = getColorTheme({
-  accent: SECOND_THOUGHTS_ACCENT_COLOR,
-  background: SECOND_THOUGHTS_BACKGROUND_COLOR,
-  songName: SECOND_THOUGHTS_SONG_NAME_COLOR,
-  authorName: SECOND_THOUGHTS_SONG_AUTHOR_COLOR,
-  duration: SECOND_THOUGHTS_SONG_DURATION_COLOR,
-  activeSongName: SECOND_THOUGHTS_ACTIVE_SONG_SONG_NAME_COLOR,
-  activeSongAuthor: SECOND_THOUGHTS_ACTIVE_SONG_SONG_AUTHOR_COLOR,
-  activeSongDuration: SECOND_THOUGHTS_ACTIVE_SONG_SONG_DURATION_COLOR,
-  albumShadow: SECOND_THOUGHTS_ALBUM_BOX_SHADOW_COLOR,
-  albumNameColor: SECOND_THOUGHTS_ALBUM_NAME_COLOR,
-  waveColor: SECOND_THOUGHTS_WAVE_COLOR,
-});
-
 const colorsSecondThoughts = {
   backgroundColor: SECOND_THOUGHTS_COLOR_THEME.background,
   progressBarBackgroundColor:
@@ -162,61 +36,6 @@ const colorsSecondThoughts = {
   durationColor: SECOND_THOUGHTS_COLOR_THEME.song.duration,
 };
 
-// ************************************************************************
-// album 03: semplicemente. colors
-// ************************************************************************
-const SEMPLICEMENTE_ACCENT_COLOR = "#DAD4CB";
-const SEMPLICEMENTE_BACKGROUND_COLOR = "#000000";
-
-// ALBUM NAME
-const SEMPLICEMENTE_ALBUM_NAME_COLOR = chroma(SEMPLICEMENTE_ACCENT_COLOR)
-  .alpha(0.45)
-  .css();
-
-// SONG
-const SEMPLICEMENTE_SONG_NAME_COLOR = SEMPLICEMENTE_ACCENT_COLOR;
-
-const SEMPLICEMENTE_SONG_AUTHOR_COLOR = chroma(SEMPLICEMENTE_ACCENT_COLOR)
-  .alpha(1)
-  .css();
-const SEMPLICEMENTE_SONG_DURATION_COLOR = SEMPLICEMENTE_ACCENT_COLOR;
-
-const SEMPLICEMENTE_ACTIVE_SONG_SONG_NAME_COLOR = chroma(
-  SEMPLICEMENTE_ACCENT_COLOR,
-)
-  .mix(SEMPLICEMENTE_BACKGROUND_COLOR, 0.9)
-  .hex();
-
-const SEMPLICEMENTE_ACTIVE_SONG_SONG_AUTHOR_COLOR = chroma(
-  SEMPLICEMENTE_ACCENT_COLOR,
-)
-  .mix(SEMPLICEMENTE_BACKGROUND_COLOR, 0.7)
-  .hex();
-
-const SEMPLICEMENTE_ACTIVE_SONG_SONG_DURATION_COLOR = chroma(
-  SEMPLICEMENTE_ACCENT_COLOR,
-)
-  .mix(SEMPLICEMENTE_BACKGROUND_COLOR, 0.7)
-  .hex();
-
-const SEMPLICEMENTE_ALBUM_BOX_SHADOW_COLOR = chroma(SEMPLICEMENTE_ACCENT_COLOR)
-  .alpha(0.22)
-  .css();
-
-const SEMPLICEMENTE_COLOR_THEME = getColorTheme({
-  accent: SEMPLICEMENTE_ACCENT_COLOR,
-  background: SEMPLICEMENTE_BACKGROUND_COLOR,
-  songName: SEMPLICEMENTE_SONG_NAME_COLOR,
-  authorName: SEMPLICEMENTE_SONG_AUTHOR_COLOR,
-  duration: SEMPLICEMENTE_SONG_DURATION_COLOR,
-  activeSongName: SEMPLICEMENTE_ACTIVE_SONG_SONG_NAME_COLOR,
-  activeSongAuthor: SEMPLICEMENTE_ACTIVE_SONG_SONG_AUTHOR_COLOR,
-  activeSongDuration: SEMPLICEMENTE_ACTIVE_SONG_SONG_DURATION_COLOR,
-  albumShadow: SEMPLICEMENTE_ALBUM_BOX_SHADOW_COLOR,
-  albumNameColor: SEMPLICEMENTE_ALBUM_NAME_COLOR,
-  waveColor: SEMPLICEMENTE_ACCENT_COLOR,
-});
-
 const colorsSemplicemente = {
   backgroundColor: SEMPLICEMENTE_COLOR_THEME.background,
   progressBarBackgroundColor: SEMPLICEMENTE_COLOR_THEME.progressBar.background,
@@ -229,43 +48,6 @@ const colorsSemplicemente = {
   durationColor: SEMPLICEMENTE_COLOR_THEME.song.duration,
 };
 
-// ************************************************************************
-// album 04: SAFARI colors
-// ************************************************************************
-const SAFARI_DARK_YELLOW = "#FFDB2A";
-const SAFARI_ACCENT_COLOR = SAFARI_DARK_YELLOW;
-const SAFARI_BACKGROUND_COLOR = "#000000";
-const SAFARI_FOREGROUND_COLOR = "#ffffff";
-const SAFARI_ALBUM_NAME_COLOR = chroma(SAFARI_ACCENT_COLOR).alpha(0.45).css();
-const SAFARI_SONG_NAME_COLOR = chroma(SAFARI_FOREGROUND_COLOR).alpha(1).css();
-const SAFARI_SONG_AUTHOR_COLOR = chroma(SAFARI_ACCENT_COLOR).alpha(1).css();
-const SAFARI_SONG_DURATION_COLOR = SAFARI_ACCENT_COLOR;
-const SAFARI_ACTIVE_SONG_SONG_NAME_COLOR = chroma(SAFARI_ACCENT_COLOR)
-  .mix(SAFARI_BACKGROUND_COLOR, 0.9)
-  .hex();
-const SAFARI_ACTIVE_SONG_SONG_AUTHOR_COLOR = chroma(SAFARI_ACCENT_COLOR)
-  .mix(SAFARI_BACKGROUND_COLOR, 0.7)
-  .hex();
-const SAFARI_ACTIVE_SONG_SONG_DURATION_COLOR = chroma(SAFARI_ACCENT_COLOR)
-  .mix(SAFARI_BACKGROUND_COLOR, 0.7)
-  .hex();
-const SAFARI_ALBUM_BOX_SHADOW_COLOR = chroma(SAFARI_ACCENT_COLOR)
-  .alpha(0.22)
-  .css();
-const SAFARI_COLOR_THEME = getColorTheme({
-  accent: SAFARI_ACCENT_COLOR,
-  background: SAFARI_BACKGROUND_COLOR,
-  songName: SAFARI_SONG_NAME_COLOR,
-  authorName: SAFARI_SONG_AUTHOR_COLOR,
-  duration: SAFARI_SONG_DURATION_COLOR,
-  activeSongName: SAFARI_ACTIVE_SONG_SONG_NAME_COLOR,
-  activeSongAuthor: SAFARI_ACTIVE_SONG_SONG_AUTHOR_COLOR,
-  activeSongDuration: SAFARI_ACTIVE_SONG_SONG_DURATION_COLOR,
-  albumShadow: SAFARI_ALBUM_BOX_SHADOW_COLOR,
-  albumNameColor: SAFARI_ALBUM_NAME_COLOR,
-  waveColor: SAFARI_ACCENT_COLOR,
-});
-
 const colorsSafari = {
   backgroundColor: SAFARI_COLOR_THEME.background,
   progressBarBackgroundColor: SAFARI_COLOR_THEME.progressBar.background,
@@ -277,60 +59,6 @@ const colorsSafari = {
   songNameColor: SAFARI_COLOR_THEME.song.name,
   durationColor: SAFARI_COLOR_THEME.song.duration,
 };
-
-// ************************************************************************
-// album 06: STRICTLY BB colors
-// ************************************************************************
-const STRICTLY_BB_ACCENT_COLOR = "#FEFCAF";
-const STRICTLY_BB_BACKGROUND_COLOR = "#020100";
-
-// ALBUM NAME
-const STRICTLY_BB_ALBUM_NAME_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR)
-  .alpha(0.45)
-  .css();
-
-// SONG
-const STRICTLY_BB_SONG_NAME_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR)
-  .alpha(1)
-  .css();
-const STRICTLY_BB_SONG_AUTHOR_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR)
-  .alpha(0.7)
-  .css();
-const STRICTLY_BB_SONG_DURATION_COLOR = STRICTLY_BB_ACCENT_COLOR;
-
-const STRICTLY_BB_ACTIVE_SONG_SONG_NAME_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR)
-  .mix(STRICTLY_BB_BACKGROUND_COLOR, 0.9)
-  .hex();
-
-const STRICTLY_BB_ACTIVE_SONG_SONG_AUTHOR_COLOR = chroma(
-  STRICTLY_BB_ACCENT_COLOR,
-)
-  .mix(STRICTLY_BB_BACKGROUND_COLOR, 0.7)
-  .hex();
-
-const STRICTLY_BB_ACTIVE_SONG_SONG_DURATION_COLOR = chroma(
-  STRICTLY_BB_ACCENT_COLOR,
-)
-  .mix(STRICTLY_BB_BACKGROUND_COLOR, 0.7)
-  .hex();
-
-const STRICTLY_BB_ALBUM_BOX_SHADOW_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR)
-  .alpha(0.22)
-  .css();
-
-export const STRICTLY_BB_COLOR_THEME = getColorTheme({
-  accent: STRICTLY_BB_ACCENT_COLOR,
-  background: STRICTLY_BB_BACKGROUND_COLOR,
-  songName: STRICTLY_BB_SONG_NAME_COLOR,
-  authorName: STRICTLY_BB_SONG_AUTHOR_COLOR,
-  duration: STRICTLY_BB_SONG_DURATION_COLOR,
-  activeSongName: STRICTLY_BB_ACTIVE_SONG_SONG_NAME_COLOR,
-  activeSongAuthor: STRICTLY_BB_ACTIVE_SONG_SONG_AUTHOR_COLOR,
-  activeSongDuration: STRICTLY_BB_ACTIVE_SONG_SONG_DURATION_COLOR,
-  albumShadow: STRICTLY_BB_ALBUM_BOX_SHADOW_COLOR,
-  albumNameColor: STRICTLY_BB_ALBUM_NAME_COLOR,
-  waveColor: STRICTLY_BB_ACCENT_COLOR,
-});
 
 const colorsStrictlyBb = {
   backgroundColor: STRICTLY_BB_COLOR_THEME.background,

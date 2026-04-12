@@ -1,5 +1,5 @@
 import chroma from "chroma-js";
-import { getColorTheme } from "../../shared/getColorTheme";
+import { getColorTheme } from "../../shared/getColorTheme.ts";
 
 const SECOND_THOUGHTS_ACCENT_COLOR = chroma("#f05122")
   .darken(0.8)

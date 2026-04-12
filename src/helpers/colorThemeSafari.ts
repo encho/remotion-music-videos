@@ -1,5 +1,5 @@
 import chroma from "chroma-js";
-import { getColorTheme } from "../../shared/getColorTheme";
+import { getColorTheme } from "../../shared/getColorTheme.ts";
 
 // const LIGHT_YELLOW = "#FFF1AC";
 const DARK_YELLOW = "#FFDB2A";
