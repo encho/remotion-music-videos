@@ -1,5 +1,19 @@
 import chroma from "chroma-js";
 
+type GetColorThemeInput = {
+  accent: string;
+  background: string;
+  songName: string;
+  authorName: string;
+  duration: string;
+  activeSongName: string;
+  activeSongAuthor: string;
+  activeSongDuration: string;
+  albumShadow: string;
+  albumNameColor: string;
+  waveColor: string;
+};
+
 export const getColorTheme = ({
   accent,
   background,
@@ -12,19 +26,7 @@ export const getColorTheme = ({
   albumShadow,
   albumNameColor,
   waveColor,
-}: {
-  accent: string;
-  background: string;
-  songName: string;
-  authorName: string;
-  duration: string;
-  activeSongName: string;
-  activeSongAuthor: string;
-  activeSongDuration: string;
-  albumShadow: string;
-  albumNameColor: string;
-  waveColor: string;
-}) => {
+}: GetColorThemeInput) => {
   const colorTheme = {
     accent,
     background,
@@ -38,7 +40,7 @@ export const getColorTheme = ({
     song: {
       name: songName,
       author: authorName,
-      duration: duration,
+      duration,
       active: {
         name: activeSongName,
         author: activeSongAuthor,

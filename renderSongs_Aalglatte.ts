@@ -1,55 +1,6 @@
 import { spawn } from "child_process";
 import chroma from "chroma-js";
-
-export const getColorTheme = ({
-  accent,
-  background,
-  songName,
-  authorName,
-  duration,
-  activeSongName,
-  activeSongAuthor,
-  activeSongDuration,
-  albumShadow,
-  albumNameColor,
-  waveColor,
-}: {
-  accent: string;
-  background: string;
-  songName: string;
-  authorName: string;
-  duration: string;
-  activeSongName: string;
-  activeSongAuthor: string;
-  activeSongDuration: string;
-  albumShadow: string;
-  albumNameColor: string;
-  waveColor: string;
-}) => {
-  const colorTheme = {
-    accent,
-    background,
-    albumShadow,
-    albumNameColor,
-    progressBar: {
-      color: accent,
-      background: chroma(accent).alpha(0.2).css(),
-    },
-    wave: waveColor,
-    song: {
-      name: songName,
-      author: authorName,
-      duration: duration,
-      active: {
-        name: activeSongName,
-        author: activeSongAuthor,
-        duration: activeSongDuration,
-      },
-    },
-  };
-
-  return colorTheme;
-};
+import { getColorTheme } from "./shared/getColorTheme.ts";
 
 type RenderJob = {
   outputFile: string;
@@ -1691,7 +1642,7 @@ const renders: any[] = [
   // IL_PARCO_DELLA_LUNA,
   // FRANZISKA,
   // NANCY,
-  // ANGIOLINA,
+  ANGIOLINA,
   // UN_PAZZO_COME_ME,
   // GLAUB_ICH_BIN_VERLIEBT,
   // BEPPE,
@@ -1758,7 +1709,7 @@ const renders: any[] = [
   // *********************
   // ES_WAR_JEIL,
   // ES_WAR_JEIL_INSTRUMENTAL,
-  SIMPLY_Bb_BACKING_TRACK_260411,
+  // SIMPLY_Bb_BACKING_TRACK_260411,
 
   // *********************
   // THE PINCH
