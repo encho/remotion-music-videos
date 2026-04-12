@@ -1022,6 +1022,26 @@ const SIMPLY_Bb_BACKING_TRACK_260411 = {
   },
 };
 
+const SIMPLY_Bb_BACKING_TRACK_260412 = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl: "aalglatte/album-06-strictly-Bb/260412 2026-04-12 1616.wav",
+  coverImageUrl:
+    "aalglatte/album-06-strictly-Bb/SIMPLY Bb_INSTRUMENTAL Album.jpg",
+  songName:
+    '<span style="font-size:70px; font-weight:500;">Backing Track Bb Major</span><br/><span style="font-size:120px">12 April 2026</span>',
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 360 + 24,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
 // ************************************************************************
 // THE PINCH - Selling Hope Buying Time
 // ************************************************************************
@@ -1347,6 +1367,7 @@ void SMOOTH;
 void ES_WAR_JEIL;
 void ES_WAR_JEIL_INSTRUMENTAL;
 void SIMPLY_Bb_BACKING_TRACK_260411;
+void SIMPLY_Bb_BACKING_TRACK_260412;
 
 // album: the pinch
 void PINCH_MIDDAY_MAURADERS;
@@ -1370,7 +1391,7 @@ const renders: any[] = [
   // IL_PARCO_DELLA_LUNA,
   // FRANZISKA,
   // NANCY,
-  ANGIOLINA,
+  // ANGIOLINA,
   // UN_PAZZO_COME_ME,
   // GLAUB_ICH_BIN_VERLIEBT,
   // BEPPE,
@@ -1438,6 +1459,7 @@ const renders: any[] = [
   // ES_WAR_JEIL,
   // ES_WAR_JEIL_INSTRUMENTAL,
   // SIMPLY_Bb_BACKING_TRACK_260411,
+  SIMPLY_Bb_BACKING_TRACK_260412,
 
   // *********************
   // THE PINCH
