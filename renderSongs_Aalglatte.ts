@@ -978,19 +978,16 @@ const FALLENAUS = {
   },
 };
 
-// ************************************************************************
-// album 06: simply Bb
-// ************************************************************************
 const ES_WAR_JEIL = {
-  ...colorsStrictlyBb,
+  ...colorsSemplicemente,
   audioOffsetInSeconds: 0,
   audioFileUrl:
     "aalglatte/album-06-strictly-Bb/es-war-jeil 2026-04-10 1542.wav",
-  coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+  coverImageUrl: "aalglatte/album-05/AALGLATT Album.jpg",
   songName: "Es war jeil",
   songArtist: "AAL G. LATTE",
   songDurationInSeconds: 360 + 10,
-  songNr: "STRICTLY Bb",
+  songNr: "AALGLATT",
   visualizer: {
     type: "spectrum" as const,
     bassOverlay: true,
@@ -999,6 +996,28 @@ const ES_WAR_JEIL = {
     numberOfSamples: "1024" as const,
   },
 };
+
+// ************************************************************************
+// album 06: simply Bb
+// ************************************************************************
+// const ES_WAR_JEIL = {
+//   ...colorsStrictlyBb,
+//   audioOffsetInSeconds: 0,
+//   audioFileUrl:
+//     "aalglatte/album-06-strictly-Bb/es-war-jeil 2026-04-10 1542.wav",
+//   coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+//   songName: "Es war jeil",
+//   songArtist: "AAL G. LATTE",
+//   songDurationInSeconds: 360 + 10,
+//   songNr: "STRICTLY Bb",
+//   visualizer: {
+//     type: "spectrum" as const,
+//     bassOverlay: true,
+//     linesToDisplay: 40,
+//     mirrorWave: false,
+//     numberOfSamples: "1024" as const,
+//   },
+// };
 
 const ES_WAR_JEIL_INSTRUMENTAL = {
   ...colorsStrictlyBb,
@@ -1381,9 +1400,9 @@ void COME_SEI;
 void MELODIE;
 void SMOOTH;
 void FALLENAUS;
+void ES_WAR_JEIL;
 
 // album 5: strictly Bb
-void ES_WAR_JEIL;
 void ES_WAR_JEIL_INSTRUMENTAL;
 void SIMPLY_Bb_BACKING_TRACK_260411;
 void SIMPLY_Bb_BACKING_TRACK_260412;
@@ -1471,12 +1490,12 @@ const renders: any[] = [
   // COME_SEI,
   // MELODIE,
   // SMOOTH,
-  FALLENAUS,
+  // FALLENAUS,
+  ES_WAR_JEIL,
 
   // *********************
   // album 6: strictly Bb
   // *********************
-  // ES_WAR_JEIL,
   // ES_WAR_JEIL_INSTRUMENTAL,
   // SIMPLY_Bb_BACKING_TRACK_260411,
   // SIMPLY_Bb_BACKING_TRACK_260412,
