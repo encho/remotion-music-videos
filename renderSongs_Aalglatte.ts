@@ -960,6 +960,24 @@ const SMOOTH = {
   },
 };
 
+const FALLENAUS = {
+  ...colorsSemplicemente,
+  audioOffsetInSeconds: 0,
+  audioFileUrl: "aalglatte/album-05/fallenaus 2026-04-18 2007.wav",
+  coverImageUrl: "aalglatte/album-05/AALGLATT Album.jpg",
+  songName: "Fallenaus",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 180 + 32,
+  songNr: "AALGLATT",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
 // ************************************************************************
 // album 06: simply Bb
 // ************************************************************************
@@ -1362,6 +1380,7 @@ void NICE_UND_KLAR;
 void COME_SEI;
 void MELODIE;
 void SMOOTH;
+void FALLENAUS;
 
 // album 5: strictly Bb
 void ES_WAR_JEIL;
@@ -1452,6 +1471,7 @@ const renders: any[] = [
   // COME_SEI,
   // MELODIE,
   // SMOOTH,
+  FALLENAUS,
 
   // *********************
   // album 6: strictly Bb
@@ -1459,7 +1479,7 @@ const renders: any[] = [
   // ES_WAR_JEIL,
   // ES_WAR_JEIL_INSTRUMENTAL,
   // SIMPLY_Bb_BACKING_TRACK_260411,
-  SIMPLY_Bb_BACKING_TRACK_260412,
+  // SIMPLY_Bb_BACKING_TRACK_260412,
 
   // *********************
   // THE PINCH
