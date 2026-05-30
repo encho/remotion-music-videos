@@ -1079,6 +1079,62 @@ const SIMPLY_Bb_BACKING_TRACK_260412 = {
   },
 };
 
+const NACKTER_ALS_NACKT = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "aalglatte/album-06-strictly-Bb/nackter-als-nackt 2026-05-01 1407.wav",
+  coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+  songName: "Nackter als nackt",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 180 + 1,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+const HOCH = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl: "aalglatte/album-06-strictly-Bb/hoch (cro) 2026-05-23 2129.wav",
+  coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+  songName: "Hoch",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 180 + 3,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+const EINMAL_UM_DIE_WELT = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "aalglatte/album-06-strictly-Bb/einmal um die welt (CRO) 2026-05-17 1746.wav",
+  coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+  songName: "Einmal um die Welt",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 240 + 39,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
 // ************************************************************************
 // THE PINCH - Selling Hope Buying Time
 // ************************************************************************
@@ -1406,6 +1462,9 @@ void ES_WAR_JEIL;
 void ES_WAR_JEIL_INSTRUMENTAL;
 void SIMPLY_Bb_BACKING_TRACK_260411;
 void SIMPLY_Bb_BACKING_TRACK_260412;
+void NACKTER_ALS_NACKT;
+void HOCH;
+void EINMAL_UM_DIE_WELT;
 
 // album: the pinch
 void PINCH_MIDDAY_MAURADERS;
@@ -1491,7 +1550,7 @@ const renders: any[] = [
   // MELODIE,
   // SMOOTH,
   // FALLENAUS,
-  ES_WAR_JEIL,
+  // ES_WAR_JEIL,
 
   // *********************
   // album 6: strictly Bb
@@ -1499,6 +1558,9 @@ const renders: any[] = [
   // ES_WAR_JEIL_INSTRUMENTAL,
   // SIMPLY_Bb_BACKING_TRACK_260411,
   // SIMPLY_Bb_BACKING_TRACK_260412,
+  // NACKTER_ALS_NACKT,
+  // HOCH,
+  EINMAL_UM_DIE_WELT,
 
   // *********************
   // THE PINCH
