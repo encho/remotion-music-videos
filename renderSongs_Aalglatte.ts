@@ -1135,6 +1135,24 @@ const EINMAL_UM_DIE_WELT = {
   },
 };
 
+const ALLES_NEU = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl: "aalglatte/album-06-strictly-Bb/alles neu 2026-05-31 1517.wav",
+  coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+  songName: "Alles neu",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 180 + 21,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
 // ************************************************************************
 // THE PINCH - Selling Hope Buying Time
 // ************************************************************************
@@ -1465,6 +1483,7 @@ void SIMPLY_Bb_BACKING_TRACK_260412;
 void NACKTER_ALS_NACKT;
 void HOCH;
 void EINMAL_UM_DIE_WELT;
+void ALLES_NEU;
 
 // album: the pinch
 void PINCH_MIDDAY_MAURADERS;
@@ -1560,7 +1579,8 @@ const renders: any[] = [
   // SIMPLY_Bb_BACKING_TRACK_260412,
   // NACKTER_ALS_NACKT,
   // HOCH,
-  EINMAL_UM_DIE_WELT,
+  // EINMAL_UM_DIE_WELT,
+  ALLES_NEU,
 
   // *********************
   // THE PINCH

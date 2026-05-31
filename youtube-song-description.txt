@@ -1,28 +1,29 @@
-Es war jeil
+Alles neu
 --------------------------------
 🎵 CREDITS: 
-Lyrics & Title: AAL G. LATTE
-Music & Production: AAL G. LATTE
+Lyrics & Title: DER AALGLATTE
+Music & Production: DER AALGLATTE
 
 🎼 SONG INFO: 
-Duration: 6:10
-Key: BbMajor
-Tempo: ? BPM
-Date: 10 April 2026
+Duration: 
+Key: 
+Tempo: 105 BPM
+Date: 15 May 2026
 
 🎸 CHORDS: 
-Cmin7
-8-10-8-8-8-8
+Dmaj7
+x-5-7-6-7-5
 
-F7
-x-8-10-8-10-8
+E6
+x-7-9-9-9-9
 
-Bbmaj7
-x-x-8-10-10-10
+A
+5-7-7-6-5-5
 
-G7
-x-10-12-10-12-10
+F#m
+x-9-11-11-10-9
+
 
 🎺 TRUMPET (B♭): 
-Concert key: BbMajor
-Trumpet key: CMajor
+Concert key: ?
+Trumpet key: ?
