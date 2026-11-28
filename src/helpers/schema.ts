@@ -83,3 +83,41 @@ export const wideSingleSongCompositionSchema = z.object({
 export type WideSingleSongCompositionSchemaType = z.infer<
   typeof wideSingleSongCompositionSchema
 >;
+
+export const wideSingleSong2CompositionSchema = z.object({
+  // visualizer settings
+  visualizer: visualizerSchema,
+  // song data
+  coverImageUrl: z.string(),
+  backgroundImage: z
+    .object({
+      url: z.string().optional(),
+      initialZoom: z.number(),
+      initialShiftHorizontal: z.number(),
+      initialShiftVertical: z.number(),
+    })
+    .optional(),
+  // colors
+  backgroundColor: zColor(),
+  progressBarBackgroundColor: zColor(),
+  progressBarColor: zColor(),
+  shadowColor: zColor(),
+  waveColor: zColor(),
+  artistColor: zColor(),
+  songNameColor: zColor(),
+  durationColor: zColor(),
+  albumNameColor: zColor(),
+  // song data
+  songNr: z.string(),
+  songName: z.string(),
+  songArtist: z.string(),
+  songDurationInSeconds: z.number(),
+  // audio settings
+  audioFileUrl: z.string(),
+  audioOffsetInSeconds: z.number().min(0),
+  rightTextOffsetY: z.number(),
+});
+
+export type WideSingleSong2CompositionSchemaType = z.infer<
+  typeof wideSingleSong2CompositionSchema
+>;

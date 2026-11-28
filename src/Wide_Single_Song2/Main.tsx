@@ -1,8 +1,9 @@
 import React from "react";
-import { AbsoluteFill, Sequence, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, Sequence, staticFile, useVideoConfig } from "remotion";
+import { Easing, interpolate, useCurrentFrame } from "remotion";
 
 import { Spectrum } from "../Visualizer/Spectrum";
-import { WideSingleSongCompositionSchemaType } from "../helpers/schema";
+import { WideSingleSong2CompositionSchemaType } from "../helpers/schema";
 import { Waveform } from "../Visualizer/Waveform";
 import { BassOverlay } from "../Visualizer/BassOverlay";
 import { AlbumCover } from "../Visualizer/AlbumCover";
@@ -10,10 +11,11 @@ import { SongInfo } from "../Visualizer/SongInfo";
 import { FONT_FAMILY } from "../helpers/font";
 import { Audio } from "@remotion/media";
 
-export const WideSingleSong2: React.FC<WideSingleSongCompositionSchemaType> = ({
+export const WideSingleSong2: React.FC<WideSingleSong2CompositionSchemaType> = ({
   visualizer,
   audioFileUrl,
   coverImageUrl,
+  backgroundImage,
   audioOffsetInSeconds,
   songNr,
   songName,
@@ -28,14 +30,56 @@ export const WideSingleSong2: React.FC<WideSingleSongCompositionSchemaType> = ({
   songNameColor,
   durationColor,
   albumNameColor,
+  rightTextOffsetY,
 }) => {
-  const { fps } = useVideoConfig();
+  const { fps, durationInFrames } = useVideoConfig();
   const audioOffsetInFrames = Math.round(audioOffsetInSeconds * fps);
+  const frame = useCurrentFrame();
+
+  const backgroundProgress = interpolate(
+    frame,
+    [0, durationInFrames],
+    [0, 1],
+    {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+      easing: Easing.inOut(Easing.cubic),
+    },
+  );
+  const backgroundScale = interpolate(
+    backgroundProgress,
+    [0, 1],
+    [backgroundImage?.initialZoom ?? 1.08, 1],
+  );
+  const backgroundShiftHorizontal = interpolate(
+    backgroundProgress,
+    [0, 1],
+    [backgroundImage?.initialShiftHorizontal ?? 24, 0],
+  );
+  const backgroundShiftVertical = interpolate(
+    backgroundProgress,
+    [0, 1],
+    [backgroundImage?.initialShiftVertical ?? 24, 0],
+  );
 
   return (
     // Parent flex container
     <div className="flex h-full w-full" style={{ gap: 60 }}>
       <AbsoluteFill style={{ backgroundColor }} />
+      {backgroundImage?.url ? (
+        <AbsoluteFill>
+          <Img
+            src={staticFile(backgroundImage.url)}
+            style={{
+              width: "100%",
+              height: "100%",
+              objectFit: "cover",
+              transform: `translate(${backgroundShiftHorizontal}px, ${backgroundShiftVertical}px) scale(${backgroundScale})`,
+              transformOrigin: "100% 100%",
+            }}
+          />
+        </AbsoluteFill>
+      ) : null}
       {visualizer.bassOverlay ? (
         <BassOverlay audioSrc={audioFileUrl} color={shadowColor} />
       ) : null}
@@ -95,7 +139,11 @@ export const WideSingleSong2: React.FC<WideSingleSongCompositionSchemaType> = ({
             className="flex items-center justify-center"
             style={{
               fontFamily: FONT_FAMILY,
-              marginTop: -80,
+              marginTop: -80 + rightTextOffsetY,
+              marginLeft: -40,
+              transformStyle: "preserve-3d",
+              transform: "perspective(800px) rotateY(-18deg) rotateX(8deg)",
+              transformOrigin: "center",
             }}
           >
             <SongInfo

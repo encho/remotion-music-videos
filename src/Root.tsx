@@ -4,6 +4,7 @@ import { Composition, staticFile } from "remotion";
 import { Visualizer } from "./Visualizer/Main";
 import {
   visualizerCompositionSchema,
+  wideSingleSong2CompositionSchema,
   wideSingleSongCompositionSchema,
 } from "./helpers/schema";
 import { ALL_FORMATS, Input, UrlSource } from "mediabunny";
@@ -153,7 +154,7 @@ export const RemotionRoot: React.FC = () => {
         component={WideSingleSong2}
         width={1920}
         height={1080}
-        schema={wideSingleSongCompositionSchema}
+        schema={wideSingleSong2CompositionSchema}
         // Default props you can override via CLI
         defaultProps={{
           audioOffsetInSeconds: 0,
@@ -162,6 +163,12 @@ export const RemotionRoot: React.FC = () => {
             "aalglatte/album-07-sensation/solo_noi 2026-11-28 1329.wav",
           coverImageUrl:
             "aalglatte/album-07-sensation/Sensation Nero Krueger Album.jpg",
+          backgroundImage: {
+            url: "aalglatte/album-07-sensation/Trumpet Player in Diagonal Light.png",
+            initialZoom: 1.15,
+            initialShiftHorizontal: 40,
+            initialShiftVertical: 30,
+          },
           songName: "Solo Noi",
           songArtist: "NERO KRÜGER",
           songDurationInSeconds: 3 * 60 + 37,
@@ -195,6 +202,7 @@ export const RemotionRoot: React.FC = () => {
             mirrorWave: false,
             numberOfSamples: "1024" as const,
           },
+          rightTextOffsetY: 400,
         }}
         calculateMetadata={async ({ props }) => {
           // Determine actual URLs using staticFile()

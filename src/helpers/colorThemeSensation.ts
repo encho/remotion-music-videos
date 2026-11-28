@@ -1,13 +1,12 @@
 import chroma from "chroma-js";
 import { getColorTheme } from "../../shared/getColorTheme.ts";
 
-const STRICTLY_BB_ACCENT_COLOR = "#020100";
+const STRICTLY_BB_ACCENT_COLOR = "#C58A32";
 const STRICTLY_BB_BACKGROUND_COLOR = "#D9BFEF";
-const STRICTLY_BB_GOLD_COLOR = "#C58A32";
 
 // ALBUM NAME
 const STRICTLY_BB_ALBUM_NAME_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR)
-  .alpha(0.45)
+  .alpha(1)
   .css();
 
 // SONG
@@ -15,30 +14,28 @@ const STRICTLY_BB_SONG_NAME_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR)
   .alpha(1)
   .css();
 const STRICTLY_BB_SONG_AUTHOR_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR)
-  .alpha(0.7)
+  .alpha(1)
   .css();
 const STRICTLY_BB_SONG_DURATION_COLOR = STRICTLY_BB_ACCENT_COLOR;
 
-const STRICTLY_BB_ACTIVE_SONG_SONG_NAME_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR)
-  .mix(STRICTLY_BB_BACKGROUND_COLOR, 0.9)
-  .hex();
+const STRICTLY_BB_ACTIVE_SONG_SONG_NAME_COLOR = STRICTLY_BB_ACCENT_COLOR;
 
 const STRICTLY_BB_ACTIVE_SONG_SONG_AUTHOR_COLOR = chroma(
   STRICTLY_BB_ACCENT_COLOR,
 )
-  .mix(STRICTLY_BB_BACKGROUND_COLOR, 0.7)
-  .hex();
+  .alpha(1)
+  .css();
 
 const STRICTLY_BB_ACTIVE_SONG_SONG_DURATION_COLOR = chroma(
   STRICTLY_BB_ACCENT_COLOR,
 )
-  .mix(STRICTLY_BB_BACKGROUND_COLOR, 0.7)
-  .hex();
+  .alpha(1)
+  .css();
 
 const STRICTLY_BB_ALBUM_BOX_SHADOW_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR)
   .alpha(0.22)
   .css();
-const STRICTLY_BB_WAVE_COLOR = chroma(STRICTLY_BB_GOLD_COLOR).alpha(0.65).css();
+const STRICTLY_BB_WAVE_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR).alpha(0.65).css();
 
 export const COLOR_THEME = getColorTheme({
   accent: STRICTLY_BB_ACCENT_COLOR,
