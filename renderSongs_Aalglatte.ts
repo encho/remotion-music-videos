@@ -1351,9 +1351,9 @@ const SOLO_NOI = {
     numberOfSamples: "1024" as const,
   },
   songInfoStyle: {
-    offsetY: 500,
-    offsetX: -150,
-    zoom: 0.75,
+    offsetY: 375,
+    offsetX: 0,
+    zoom: 1.05,
     shadow: true,
   },
 };
