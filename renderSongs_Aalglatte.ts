@@ -4,10 +4,12 @@ import { COLOR_THEME as SECOND_THOUGHTS_COLOR_THEME } from "./src/helpers/colorT
 import { COLOR_THEME as STRICTLY_BB_COLOR_THEME } from "./src/helpers/colorThemeStrictlyBb.ts";
 import { COLOR_THEME as SEMPLICEMENTE_COLOR_THEME } from "./src/helpers/colorThemeSemplicemente.ts";
 import { COLOR_THEME as SAFARI_COLOR_THEME } from "./src/helpers/colorThemeSafari.ts";
+import { COLOR_THEME as SENSATION_COLOR_THEME } from "./src/helpers/colorThemeSensation.ts";
 
 type RenderJob = {
   outputFile: string;
   props: any;
+  compositionId?: "WideSingleSong" | "WideSingleSong2";
 };
 
 const colorsRitornoAlFuturo = {
@@ -70,6 +72,18 @@ const colorsStrictlyBb = {
   albumNameColor: STRICTLY_BB_COLOR_THEME.albumNameColor,
   songNameColor: STRICTLY_BB_COLOR_THEME.song.name,
   durationColor: STRICTLY_BB_COLOR_THEME.song.duration,
+};
+
+const colorsSensation = {
+  backgroundColor: SENSATION_COLOR_THEME.background,
+  progressBarBackgroundColor: SENSATION_COLOR_THEME.progressBar.background,
+  progressBarColor: SENSATION_COLOR_THEME.progressBar.color,
+  shadowColor: SENSATION_COLOR_THEME.albumShadow,
+  waveColor: SENSATION_COLOR_THEME.wave,
+  artistColor: SENSATION_COLOR_THEME.song.author,
+  albumNameColor: SENSATION_COLOR_THEME.albumNameColor,
+  songNameColor: SENSATION_COLOR_THEME.song.name,
+  durationColor: SENSATION_COLOR_THEME.song.duration,
 };
 
 // ************************************************************************
@@ -503,8 +517,7 @@ const PANE_E_SALE = {
 const UNA_NOTTE_CHE_VOLA_VIA = {
   ...colorsSemplicemente,
   audioOffsetInSeconds: 0,
-  audioFileUrl:
-    "aalglatte/album-03/una-notte-che-vola-via/04-una-notte-che-vola-via.mp3",
+  audioFileUrl: "aalglatte/album-03/una-notte-che-vola-via/04-una-notte-che-vola-via.mp3",
   coverImageUrl: "aalglatte/album-03/semplicemente album@2x.png",
   songName: "Una notte che vola via",
   songArtist: "AAL G. LATTE",
@@ -854,8 +867,7 @@ const DIMMI_DIMMI = {
 const BLEIBT_ALLES_ANDERS = {
   ...colorsSemplicemente,
   audioOffsetInSeconds: 0,
-  audioFileUrl:
-    "aalglatte/album-05/bleibt alles anders - h.groenemeyer 2026-03-08 1508.mp3",
+  audioFileUrl: "aalglatte/album-05/bleibt alles anders - h.groenemeyer 2026-03-08 1508.mp3",
   coverImageUrl: "aalglatte/album-05/AALGLATT Album.jpg",
   songName: "Bleibt alles anders",
   songArtist: "AAL G. LATTE",
@@ -981,8 +993,7 @@ const FALLENAUS = {
 const ES_WAR_JEIL = {
   ...colorsSemplicemente,
   audioOffsetInSeconds: 0,
-  audioFileUrl:
-    "aalglatte/album-06-strictly-Bb/es-war-jeil 2026-04-10 1542.wav",
+  audioFileUrl: "aalglatte/album-06-strictly-Bb/es-war-jeil 2026-04-10 1542.wav",
   coverImageUrl: "aalglatte/album-05/AALGLATT Album.jpg",
   songName: "Es war jeil",
   songArtist: "AAL G. LATTE",
@@ -1309,11 +1320,20 @@ const NICH_EJAL = {
 // album 07: sensation
 // ************************************************************************
 const SOLO_NOI = {
-  ...colorsStrictlyBb,
+  compositionId: "WideSingleSong2" as const,
+  ...colorsSensation,
   audioOffsetInSeconds: 0,
   audioFileUrl: "aalglatte/album-07-sensation/solo_noi 2026-11-28 1329.wav",
   coverImageUrl:
     "aalglatte/album-07-sensation/Sensation Nero Krueger Album.jpg",
+  backgroundImage: {
+    url: "aalglatte/album-07-sensation/Trumpet Player in Diagonal Light.png",
+    initialZoom: 1.1,
+    horizontalAmplitude: 20,
+    verticalAmplitude: 15,
+    cycleDurationInSeconds: 12,
+    phaseInRadians: 0,
+  },
   songName: "Solo Noi",
   songArtist: "NERO KRÜGER",
   songDurationInSeconds: 3 * 60 + 37,
@@ -1321,9 +1341,17 @@ const SOLO_NOI = {
   visualizer: {
     type: "spectrum" as const,
     bassOverlay: true,
-    linesToDisplay: 40,
+    linesToDisplay: 80,
+    linesWidth: 12,
+    widthPercentage: 100,
     mirrorWave: false,
     numberOfSamples: "1024" as const,
+  },
+  songInfoStyle: {
+    offsetY: 500,
+    offsetX: -150,
+    zoom: 0.75,
+    shadow: true,
   },
 };
 
@@ -1817,7 +1845,11 @@ const renders: any[] = [
   // PINCH_HOME,
 ];
 
-async function runRender({ outputFile, props }: RenderJob) {
+async function runRender({
+  outputFile,
+  props,
+  compositionId = "WideSingleSong",
+}: RenderJob) {
   return new Promise<void>((resolve, reject) => {
     console.log(`\n🎬 Starting: ${outputFile}\n`);
 
@@ -1826,7 +1858,7 @@ async function runRender({ outputFile, props }: RenderJob) {
       [
         "remotion",
         "render",
-        "WideSingleSong",
+        compositionId,
         outputFile,
         "--props",
         JSON.stringify(props),
@@ -1858,6 +1890,10 @@ async function runAllSequential() {
     for (const render of renders) {
       const job = {
         props: render,
+        compositionId: render.compositionId as
+          | "WideSingleSong"
+          | "WideSingleSong2"
+          | undefined,
         outputFile: `./out/aalglatte/${
           render.songName
             .toLowerCase()

@@ -189,18 +189,6 @@ export const RemotionRoot: React.FC = () => {
           songNameColor: COLOR_THEME.song.name,
           durationColor: COLOR_THEME.song.duration,
           albumNameColor: COLOR_THEME.albumNameColor,
-          // songNr: "Volume 03",
-          // songNr: "Volume 03",
-          // songNr: "Semplicemente.",
-          // songName: "Ich Kanone Dich nicht Leben",
-          // songArtist: "AAL G. LATTE",
-          // songDurationInSeconds: 180 + 8,
-          // songNr: "SAFARI",
-
-          // songNr: "Ritorno al Futuro",
-          // songName: "Deine Liebe klebt",
-          // songArtist: "AAL G. LATTE",
-          // songDurationInSeconds: 129,
           visualizer: {
             type: "spectrum" as const,
             bassOverlay: true,
