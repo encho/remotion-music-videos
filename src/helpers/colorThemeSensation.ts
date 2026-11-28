@@ -38,9 +38,7 @@ const STRICTLY_BB_ACTIVE_SONG_SONG_DURATION_COLOR = chroma(
 const STRICTLY_BB_ALBUM_BOX_SHADOW_COLOR = chroma(STRICTLY_BB_ACCENT_COLOR)
   .alpha(0.22)
   .css();
-const STRICTLY_BB_WAVE_COLOR = chroma(STRICTLY_BB_GOLD_COLOR)
-  .alpha(0.65)
-  .css();
+const STRICTLY_BB_WAVE_COLOR = chroma(STRICTLY_BB_GOLD_COLOR).alpha(0.65).css();
 
 export const COLOR_THEME = getColorTheme({
   accent: STRICTLY_BB_ACCENT_COLOR,
