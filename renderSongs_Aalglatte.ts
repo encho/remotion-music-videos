@@ -1374,7 +1374,7 @@ const WAGE_DEN_WAHNSINN = {
     cycleDurationInSeconds: 12,
     phaseInRadians: 0,
   },
-  songName: "Wage Den Wahnsinn",
+  songName: "Wage den Wahnsinn",
   songArtist: "NERO KRÜGER",
   songDurationInSeconds: 4 * 60 + 58,
   songNr: "Sensation",

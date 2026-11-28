@@ -84,12 +84,12 @@ export const RemotionRoot: React.FC = () => {
           audioOffsetInSeconds: 0,
 
           audioFileUrl:
-            "aalglatte/album-07-sensation/solo_noi 2026-11-28 1329.wav",
+            "aalglatte/album-07-sensation/wage den wahnsinn 2026-11-28 1602.wav",
           coverImageUrl:
             "aalglatte/album-07-sensation/Sensation Nero Krueger Album.jpg",
-          songName: "Solo Noi",
+          songName: "Wage Den Wahnsinn",
           songArtist: "NERO KRÜGER",
-          songDurationInSeconds: 3 * 60 + 37,
+          songDurationInSeconds: 4 * 60 + 58,
           songNr: "Sensation",
 
           backgroundColor: COLOR_THEME.background,
@@ -164,7 +164,7 @@ export const RemotionRoot: React.FC = () => {
           audioOffsetInSeconds: 0,
 
           audioFileUrl:
-            "aalglatte/album-07-sensation/solo_noi 2026-11-28 1329.wav",
+            "aalglatte/album-07-sensation/wage den wahnsinn 2026-11-28 1602.wav",
           coverImageUrl:
             "aalglatte/album-07-sensation/Sensation Nero Krueger Album.jpg",
           backgroundImage: {
@@ -175,9 +175,9 @@ export const RemotionRoot: React.FC = () => {
             cycleDurationInSeconds: 12,
             phaseInRadians: 0,
           },
-          songName: "Solo Noi",
+          songName: "Wage den Wahnsinn",
           songArtist: "NERO KRÜGER",
-          songDurationInSeconds: 3 * 60 + 37,
+          songDurationInSeconds: 4 * 60 + 58,
           songNr: "Sensation",
 
           backgroundColor: COLOR_THEME.background,
