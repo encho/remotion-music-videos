@@ -7,7 +7,7 @@ const spectrumContainer: React.CSSProperties = {
   flexDirection: "row",
   height: "30rem",
   alignItems: "center",
-  justifyContent: "center",
+  justifyContent: "space-between",
   gap: "0px",
   overflow: "hidden",
   width: "100%",
@@ -20,6 +20,8 @@ export const Spectrum: React.FC<{
   readonly mirrorWave: boolean;
   readonly audioSrc: string;
   readonly heightFactor: number;
+  readonly linesWidth?: number;
+  readonly widthPercentage?: number;
 }> = ({
   barColor,
   numberOfSamples,
@@ -27,6 +29,8 @@ export const Spectrum: React.FC<{
   mirrorWave,
   audioSrc,
   heightFactor,
+  linesWidth = 3,
+  widthPercentage = 100,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -61,19 +65,20 @@ export const Spectrum: React.FC<{
     : normalizedData;
 
   return (
-    <div style={spectrumContainer}>
+    <div style={{ ...spectrumContainer, width: `${widthPercentage}%` }}>
       {frequenciesToDisplay.map((v, i) => {
         return (
           <div
             key={i}
             style={{
-              flex: 1,
+              flex: 0,
               backgroundColor: barColor,
               height: `${Math.min(100 * heightFactor, 80 * heightFactor * v)}%`,
               // borderRadius: "8px",
               borderRadius: 3,
-              margin: "0 0.5%",
-              minWidth: "1px",
+              margin: `0 ${Math.max(1, linesWidth * 0.35)}px`,
+              minWidth: linesWidth,
+              width: linesWidth,
               boxShadow: "0 2px 6px rgba(0, 0, 0, 0.25)", // subtle shadow
             }}
           />

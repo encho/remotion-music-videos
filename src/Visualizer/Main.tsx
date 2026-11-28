@@ -55,7 +55,12 @@ export const Visualizer: React.FC<AudiogramCompositionSchemaType> = ({
           }}
         >
           <div style={{ marginLeft: 80, marginTop: 30, position: "relative" }}>
-            <AlbumCover imageUrl={coverImageUrl} audioSrc={audioFileUrl} />
+            <AlbumCover
+              imageUrl={coverImageUrl}
+              audioSrc={audioFileUrl}
+              shadowColor={COLOR_THEME.accent}
+              soundVisualizationEl={<></>}
+            />
 
             {/* overlay that covers the whole album cover */}
             <div className="absolute inset-0 flex justify-center items-center">
@@ -76,6 +81,8 @@ export const Visualizer: React.FC<AudiogramCompositionSchemaType> = ({
                     mirrorWave={visualizer.mirrorWave}
                     numberOfSamples={Number(visualizer.numberOfSamples)}
                     waveLinesToDisplay={visualizer.linesToDisplay}
+                    linesWidth={visualizer.linesWidth}
+                    widthPercentage={visualizer.widthPercentage}
                   />
                 ) : null}
               </div>

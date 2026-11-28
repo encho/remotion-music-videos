@@ -78,6 +78,7 @@ export const WideSingleSong: React.FC<WideSingleSongCompositionSchemaType> = ({
                     mirrorWave={visualizer.mirrorWave}
                     numberOfSamples={Number(visualizer.numberOfSamples)}
                     waveLinesToDisplay={visualizer.linesToDisplay}
+                    linesWidth={visualizer.linesWidth}
                   />
                 ) : (
                   <></>

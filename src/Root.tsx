@@ -37,6 +37,8 @@ export const RemotionRoot: React.FC = () => {
             type: "spectrum" as const,
             bassOverlay: true,
             linesToDisplay: 55,
+            linesWidth: 3,
+            widthPercentage: 100,
             mirrorWave: false,
             numberOfSamples: "1024" as const,
           },
@@ -115,6 +117,8 @@ export const RemotionRoot: React.FC = () => {
             type: "spectrum" as const,
             bassOverlay: true,
             linesToDisplay: 40,
+            linesWidth: 3,
+            widthPercentage: 100,
             mirrorWave: false,
             numberOfSamples: "1024" as const,
           },
@@ -200,13 +204,18 @@ export const RemotionRoot: React.FC = () => {
           visualizer: {
             type: "spectrum" as const,
             bassOverlay: true,
-            linesToDisplay: 40,
+            linesToDisplay: 80,
+            linesWidth: 12,
+            widthPercentage: 100,
             mirrorWave: false,
             numberOfSamples: "1024" as const,
           },
-          rightTextOffsetY: 700,
-          rightTextZoom: 0.85,
-          rightTextShadow: true,
+          songInfoStyle: {
+            offsetY: 500,
+            offsetX: -150,
+            zoom: 0.75,
+            shadow: true,
+          },
         }}
         calculateMetadata={async ({ props }) => {
           // Determine actual URLs using staticFile()

@@ -32,11 +32,9 @@ export const WideSingleSong2: React.FC<
   songNameColor,
   durationColor,
   albumNameColor,
-  rightTextOffsetY,
-  rightTextZoom,
-  rightTextShadow,
+  songInfoStyle,
 }) => {
-  const { fps } = useVideoConfig();
+  const { fps, width: compositionWidth } = useVideoConfig();
   const audioOffsetInFrames = Math.round(audioOffsetInSeconds * fps);
   const frame = useCurrentFrame();
 
@@ -95,27 +93,7 @@ export const WideSingleSong2: React.FC<
               audioSrc={audioFileUrl}
               zoomFactor={2}
               shadowColor={shadowColor}
-              soundVisualizationEl={
-                visualizer.type === "oscilloscope" ? (
-                  <Waveform
-                    waveColor={waveColor}
-                    audioSrc={audioFileUrl}
-                    windowInSeconds={visualizer.windowInSeconds}
-                    amplitude={visualizer.amplitude}
-                  />
-                ) : visualizer.type === "spectrum" ? (
-                  <Spectrum
-                    heightFactor={0.5}
-                    barColor={waveColor}
-                    audioSrc={audioFileUrl}
-                    mirrorWave={visualizer.mirrorWave}
-                    numberOfSamples={Number(visualizer.numberOfSamples)}
-                    waveLinesToDisplay={visualizer.linesToDisplay}
-                  />
-                ) : (
-                  <></>
-                )
-              }
+              soundVisualizationEl={<></>}
             />
           </div>
         </div>
@@ -128,12 +106,12 @@ export const WideSingleSong2: React.FC<
             className="flex items-center justify-center"
             style={{
               fontFamily: FONT_FAMILY,
-              marginTop: -80 + rightTextOffsetY,
-              marginLeft: -40,
+              marginTop: -80 + songInfoStyle.offsetY,
+              marginLeft: -40 + songInfoStyle.offsetX,
               transformStyle: "preserve-3d",
-              transform: `scale(${rightTextZoom ?? 1}) perspective(800px) rotateY(-18deg) rotateX(8deg)`,
+              transform: `scale(${songInfoStyle.zoom}) perspective(800px) rotateY(-18deg) rotateX(8deg)`,
               transformOrigin: "center",
-              textShadow: rightTextShadow
+              textShadow: songInfoStyle.shadow
                 ? "0 2px 4px rgba(0, 0, 0, 0.75), 2px 4px 10px rgba(0, 0, 0, 0.55), 0 0 2px rgba(0, 0, 0, 0.9)"
                 : undefined,
             }}
@@ -153,6 +131,58 @@ export const WideSingleSong2: React.FC<
           </div>
         </Sequence>
       </div>
+
+      {visualizer.type === "oscilloscope" ? (
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            top: "auto",
+            right: "auto",
+            bottom: 0,
+            width: compositionWidth,
+            height: 220,
+            overflow: "hidden",
+            pointerEvents: "none",
+            opacity: 0.9,
+            zIndex: 10,
+          }}
+        >
+          <Waveform
+            waveColor={waveColor}
+            audioSrc={audioFileUrl}
+            windowInSeconds={visualizer.windowInSeconds}
+            amplitude={visualizer.amplitude}
+          />
+        </div>
+      ) : (
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            top: "auto",
+            right: "auto",
+            bottom: 0,
+            width: compositionWidth,
+            height: 220,
+            overflow: "hidden",
+            pointerEvents: "none",
+            opacity: 0.9,
+            zIndex: 10,
+          }}
+        >
+          <Spectrum
+            heightFactor={0.5}
+            barColor={waveColor}
+            audioSrc={audioFileUrl}
+            mirrorWave={visualizer.mirrorWave}
+            numberOfSamples={Number(visualizer.numberOfSamples)}
+            waveLinesToDisplay={visualizer.linesToDisplay}
+            linesWidth={visualizer.linesWidth}
+            widthPercentage={visualizer.widthPercentage}
+          />
+        </div>
+      )}
     </div>
   );
 };

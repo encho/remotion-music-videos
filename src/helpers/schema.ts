@@ -10,6 +10,8 @@ const baseVisualizerSchema = z.object({
 const spectrumVisualizerSchema = baseVisualizerSchema.extend({
   type: z.literal("spectrum"),
   linesToDisplay: z.number().int().min(0).default(65),
+  linesWidth: z.number().positive().optional(),
+  widthPercentage: z.number().min(1).max(100).default(100),
   mirrorWave: z.boolean(),
   numberOfSamples: z
     .enum(["32", "64", "128", "256", "512", "1024"])
@@ -117,9 +119,12 @@ export const wideSingleSong2CompositionSchema = z.object({
   // audio settings
   audioFileUrl: z.string(),
   audioOffsetInSeconds: z.number().min(0),
-  rightTextOffsetY: z.number(),
-  rightTextZoom: z.number().positive().default(1),
-  rightTextShadow: z.boolean().default(false),
+  songInfoStyle: z.object({
+    offsetY: z.number(),
+    offsetX: z.number().default(0),
+    zoom: z.number().positive().default(1),
+    shadow: z.boolean().default(false),
+  }),
 });
 
 export type WideSingleSong2CompositionSchemaType = z.infer<
