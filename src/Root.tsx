@@ -165,9 +165,11 @@ export const RemotionRoot: React.FC = () => {
             "aalglatte/album-07-sensation/Sensation Nero Krueger Album.jpg",
           backgroundImage: {
             url: "aalglatte/album-07-sensation/Trumpet Player in Diagonal Light.png",
-            initialZoom: 1.15,
-            initialShiftHorizontal: 40,
-            initialShiftVertical: 30,
+            initialZoom: 1.1,
+            horizontalAmplitude: 20,
+            verticalAmplitude: 15,
+            cycleDurationInSeconds: 12,
+            phaseInRadians: 0,
           },
           songName: "Solo Noi",
           songArtist: "NERO KRÜGER",
@@ -202,7 +204,9 @@ export const RemotionRoot: React.FC = () => {
             mirrorWave: false,
             numberOfSamples: "1024" as const,
           },
-          rightTextOffsetY: 400,
+          rightTextOffsetY: 600,
+          rightTextZoom: 0.85,
+          rightTextShadow: true,
         }}
         calculateMetadata={async ({ props }) => {
           // Determine actual URLs using staticFile()

@@ -93,8 +93,10 @@ export const wideSingleSong2CompositionSchema = z.object({
     .object({
       url: z.string().optional(),
       initialZoom: z.number(),
-      initialShiftHorizontal: z.number(),
-      initialShiftVertical: z.number(),
+      horizontalAmplitude: z.number(),
+      verticalAmplitude: z.number(),
+      cycleDurationInSeconds: z.number().positive(),
+      phaseInRadians: z.number(),
     })
     .optional(),
   // colors
@@ -116,6 +118,8 @@ export const wideSingleSong2CompositionSchema = z.object({
   audioFileUrl: z.string(),
   audioOffsetInSeconds: z.number().min(0),
   rightTextOffsetY: z.number(),
+  rightTextZoom: z.number().positive().default(1),
+  rightTextShadow: z.boolean().default(false),
 });
 
 export type WideSingleSong2CompositionSchemaType = z.infer<
