@@ -517,7 +517,8 @@ const PANE_E_SALE = {
 const UNA_NOTTE_CHE_VOLA_VIA = {
   ...colorsSemplicemente,
   audioOffsetInSeconds: 0,
-  audioFileUrl: "aalglatte/album-03/una-notte-che-vola-via/04-una-notte-che-vola-via.mp3",
+  audioFileUrl:
+    "aalglatte/album-03/una-notte-che-vola-via/04-una-notte-che-vola-via.mp3",
   coverImageUrl: "aalglatte/album-03/semplicemente album@2x.png",
   songName: "Una notte che vola via",
   songArtist: "AAL G. LATTE",
@@ -867,7 +868,8 @@ const DIMMI_DIMMI = {
 const BLEIBT_ALLES_ANDERS = {
   ...colorsSemplicemente,
   audioOffsetInSeconds: 0,
-  audioFileUrl: "aalglatte/album-05/bleibt alles anders - h.groenemeyer 2026-03-08 1508.mp3",
+  audioFileUrl:
+    "aalglatte/album-05/bleibt alles anders - h.groenemeyer 2026-03-08 1508.mp3",
   coverImageUrl: "aalglatte/album-05/AALGLATT Album.jpg",
   songName: "Bleibt alles anders",
   songArtist: "AAL G. LATTE",
@@ -993,7 +995,8 @@ const FALLENAUS = {
 const ES_WAR_JEIL = {
   ...colorsSemplicemente,
   audioOffsetInSeconds: 0,
-  audioFileUrl: "aalglatte/album-06-strictly-Bb/es-war-jeil 2026-04-10 1542.wav",
+  audioFileUrl:
+    "aalglatte/album-06-strictly-Bb/es-war-jeil 2026-04-10 1542.wav",
   coverImageUrl: "aalglatte/album-05/AALGLATT Album.jpg",
   songName: "Es war jeil",
   songArtist: "AAL G. LATTE",
