@@ -1358,6 +1358,43 @@ const SOLO_NOI = {
   },
 };
 
+const WAGE_DEN_WAHNSINN = {
+  compositionId: "WideSingleSong2" as const,
+  ...colorsSensation,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "aalglatte/album-07-sensation/wage den wahnsinn 2026-11-28 1602.wav",
+  coverImageUrl:
+    "aalglatte/album-07-sensation/Sensation Nero Krueger Album.jpg",
+  backgroundImage: {
+    url: "aalglatte/album-07-sensation/Trumpet Player in Diagonal Light.png",
+    initialZoom: 1.1,
+    horizontalAmplitude: 20,
+    verticalAmplitude: 15,
+    cycleDurationInSeconds: 12,
+    phaseInRadians: 0,
+  },
+  songName: "Wage Den Wahnsinn",
+  songArtist: "NERO KRÜGER",
+  songDurationInSeconds: 4 * 60 + 58,
+  songNr: "Sensation",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 80,
+    linesWidth: 12,
+    widthPercentage: 100,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+  songInfoStyle: {
+    offsetY: 375,
+    offsetX: 0,
+    zoom: 1.05,
+    shadow: true,
+  },
+};
+
 // ************************************************************************
 // THE PINCH - Selling Hope Buying Time
 // ************************************************************************
@@ -1718,6 +1755,10 @@ void IMMER_WENN_DU_KLOPFST;
 void WIEDA_INNA_KISTE;
 void NICH_EJAL;
 
+// album 7: sensation
+void SOLO_NOI;
+void WAGE_DEN_WAHNSINN;
+
 // album: the pinch
 void PINCH_MIDDAY_MAURADERS;
 void PINCH_STAY_FREE;
@@ -1827,7 +1868,8 @@ const renders: any[] = [
   // *********************
   // album 7: sensation
   // *********************
-  SOLO_NOI,
+  // SOLO_NOI,
+  WAGE_DEN_WAHNSINN,
 
   // *********************
   // THE PINCH
