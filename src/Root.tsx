@@ -204,7 +204,7 @@ export const RemotionRoot: React.FC = () => {
             mirrorWave: false,
             numberOfSamples: "1024" as const,
           },
-          rightTextOffsetY: 600,
+          rightTextOffsetY: 700,
           rightTextZoom: 0.85,
           rightTextShadow: true,
         }}

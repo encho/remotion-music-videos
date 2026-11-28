@@ -1,10 +1,5 @@
 import React from "react";
-import {
-  AbsoluteFill,
-  Img,
-  Sequence,
-  staticFile,
-} from "remotion";
+import { AbsoluteFill, Img, Sequence, staticFile } from "remotion";
 import { useCurrentFrame, useVideoConfig } from "remotion";
 
 import { Spectrum } from "../Visualizer/Spectrum";
