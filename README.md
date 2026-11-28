@@ -1,13 +1,12 @@
-# Remotion Music Visualization Template
+# DER AALGLATTE Remotion Music Visualization
 
-<div class='grid' markdown>
-  <img alt='Spectrum Visualizer' width='300px' src='https://github.com/user-attachments/assets/74095cfd-5507-4875-9e55-2b7f66c72287' />
-  <img alt='Waveform Visualizer' width='300px' src='https://github.com/user-attachments/assets/601b760c-952b-4fe4-90f4-527c9e2ad8b3' />
-</div>
+Usage:
 
-This template allows you to create stunning music visualization videos. Perfect for sharing song previews, album teasers, or music snippets on social media with beautiful visual effects synchronized to your audio.
+```console
+npx ts-node renderSongs_Aalglatte.ts
+```
 
-## Commands
+## Development Commands
 
 **Install Dependencies**
 

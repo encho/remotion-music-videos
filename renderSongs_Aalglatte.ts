@@ -1153,6 +1153,180 @@ const ALLES_NEU = {
   },
 };
 
+const CHIAMAMI_CAPO_DEMO = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl: "aalglatte/album-06-strictly-Bb/chiamami capo demo 1.wav",
+  coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+  songName: "Chiamami Capo (Demo)",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 360 + 30,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+const HEARTBEAT_CITY = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "aalglatte/album-06-strictly-Bb/heartbeat city 2026-07-04 1756.wav",
+  coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+  songName: "Heartbeat City",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 120 + 31,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+const HEARTBEAT_CITY_INSTRUMENTAL = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "aalglatte/album-06-strictly-Bb/heartbeat city INSTRUMENTAL 2026-07-04 1800.wav",
+  coverImageUrl:
+    "aalglatte/album-06-strictly-Bb/SIMPLY Bb_INSTRUMENTAL Album.jpg",
+  songName: "Heartbeat City (Instrumental)",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 120 + 31,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+const FATIH_BLUES = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "aalglatte/album-06-strictly-Bb/Fatih Blues 2026-07-18 1425.wav",
+  coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+  songName: "Fatih Blues",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 180,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+const FATIH_BLUES_INSTRUMENTAL = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "aalglatte/album-06-strictly-Bb/Fatih Blues Instrumental 2026-07-18 1428.wav",
+  coverImageUrl:
+    "aalglatte/album-06-strictly-Bb/SIMPLY Bb_INSTRUMENTAL Album.jpg",
+  songName: "Fatih Blues (Instrumental)",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 180,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+const IMMER_WENN_DU_KLOPFST = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "aalglatte/album-06-strictly-Bb/wenn du klopfst 2026-08-23 2051.wav",
+  coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+  songName: "Immer Wenn Du Klopfst",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 5 * 60 + 16,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+const WIEDA_INNA_KISTE = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "aalglatte/album-06-strictly-Bb/wieda inna kiste 2026-09-13 1212.wav",
+  coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+  songName: "Wieda Inna Kiste",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 2 * 60 + 44,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+const NICH_EJAL = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl: "aalglatte/album-06-strictly-Bb/nich_ejal 2026-11-14 1806.wav",
+  coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
+  songName: "Nich Ejal",
+  songArtist: "AAL G. LATTE",
+  songDurationInSeconds: 1 * 60 + 57,
+  songNr: "STRICTLY Bb",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
+// ************************************************************************
+// album 07: sensation
+// ************************************************************************
+const SOLO_NOI = {
+  ...colorsStrictlyBb,
+  audioOffsetInSeconds: 0,
+  audioFileUrl: "aalglatte/album-07-sensation/solo_noi 2026-11-28 1329.wav",
+  coverImageUrl:
+    "aalglatte/album-07-sensation/Sensation Nero Krueger Album.jpg",
+  songName: "Solo Noi",
+  songArtist: "NERO KRÜGER",
+  songDurationInSeconds: 3 * 60 + 37,
+  songNr: "Sensation",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
 // ************************************************************************
 // THE PINCH - Selling Hope Buying Time
 // ************************************************************************
@@ -1416,6 +1590,26 @@ const PINCH_CYCLONES = {
   },
 };
 
+const PINCH_HOME = {
+  ...colorsSafari,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "the-pinch/The Pinch - Selling Hope Buying Time/14_The Pinch_Home_24bit_48khz.wav",
+  coverImageUrl:
+    "the-pinch/The Pinch - Selling Hope Buying Time/selling_hope_ep_cover_bop_01_2800px.jpg",
+  songName: "Home",
+  songArtist: "THE PINCH",
+  songDurationInSeconds: 240 + 43,
+  songNr: "Selling Hope Buying Time",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 40,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+};
+
 // album 1: ritorno al futuro
 void IL_PARCO_DELLA_LUNA;
 void FRANZISKA;
@@ -1484,6 +1678,14 @@ void NACKTER_ALS_NACKT;
 void HOCH;
 void EINMAL_UM_DIE_WELT;
 void ALLES_NEU;
+void CHIAMAMI_CAPO_DEMO;
+void HEARTBEAT_CITY;
+void HEARTBEAT_CITY_INSTRUMENTAL;
+void FATIH_BLUES;
+void FATIH_BLUES_INSTRUMENTAL;
+void IMMER_WENN_DU_KLOPFST;
+void WIEDA_INNA_KISTE;
+void NICH_EJAL;
 
 // album: the pinch
 void PINCH_MIDDAY_MAURADERS;
@@ -1499,6 +1701,7 @@ void PINCH_INFERNO;
 void PINCH_MANS_WORLD;
 void PINCH_ABOVE_IT_ALL;
 void PINCH_CYCLONES;
+void PINCH_HOME;
 
 const renders: any[] = [
   // *********************
@@ -1580,7 +1783,20 @@ const renders: any[] = [
   // NACKTER_ALS_NACKT,
   // HOCH,
   // EINMAL_UM_DIE_WELT,
-  ALLES_NEU,
+  // ALLES_NEU,
+  // CHIAMAMI_CAPO_DEMO,
+  // HEARTBEAT_CITY,
+  // HEARTBEAT_CITY_INSTRUMENTAL,
+  //FATIH_BLUES,
+  //FATIH_BLUES_INSTRUMENTAL,
+  // IMMER_WENN_DU_KLOPFST,
+  // WIEDA_INNA_KISTE,
+  // NICH_EJAL,
+
+  // *********************
+  // album 7: sensation
+  // *********************
+  SOLO_NOI,
 
   // *********************
   // THE PINCH
@@ -1598,6 +1814,7 @@ const renders: any[] = [
   // PINCH_MANS_WORLD, //
   // PINCH_ABOVE_IT_ALL, //
   // PINCH_CYCLONES, //
+  // PINCH_HOME,
 ];
 
 async function runRender({ outputFile, props }: RenderJob) {

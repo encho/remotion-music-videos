@@ -8,7 +8,7 @@ import {
 } from "./helpers/schema";
 import { ALL_FORMATS, Input, UrlSource } from "mediabunny";
 import { WideSingleSong } from "./Wide_Single_Song/Main";
-import { COLOR_THEME } from "./helpers/colorThemeStrictlyBb";
+import { COLOR_THEME } from "./helpers/colorThemeSensation";
 // import { COLOR_THEME } from "./helpers/colorThemeRitornoAlFuturo";
 // import { COLOR_THEME } from "./helpers/colorThemeSafari";
 // import { COLOR_THEME } from "./helpers/colorThemeSemplicemente";
@@ -68,6 +68,7 @@ export const RemotionRoot: React.FC = () => {
           };
         }}
       />
+
       <Composition
         id="WideSingleSong"
         component={WideSingleSong}
@@ -77,32 +78,15 @@ export const RemotionRoot: React.FC = () => {
         // Default props you can override via CLI
         defaultProps={{
           audioOffsetInSeconds: 0,
-          // audioFileUrl:
-          //   "aalglatte/album-03/deine-liebe-klebt/02-deine-liebe-klebt.mp3",
-          // coverImageUrl: "aalglatte/album-03/pane-e-sale/Pane e Sale@2x.jpg",
-
-          // audioFileUrl:
-          //   "aalglatte/album-04/verboten/verboten__traum-ohne-stern.mp3",
-          // // coverImageUrl: "aalglatte/album-04/verboten/SAFARI Verboten.jpg",
-          // // coverImageUrl: "aalglatte/album-04/SAFARI Album.jpg",
-          // // coverImageUrl: "aalglatte/album-03/SEMPLICEMENTE. Album.jpg",
-          // coverImageUrl: "aalglatte/album-02/SECOND THOUGHTS Album.jpg",
-
-          // audioFileUrl:
-          //   "the-pinch/The Pinch - Selling Hope Buying Time/1_The Pinch_Midday Mauraders_24bit_48khz.wav",
-          // coverImageUrl:
-          //   "the-pinch/The Pinch - Selling Hope Buying Time/selling_hope_ep_cover_bop_01_2800px.jpg",
-
-          // audioFileUrl:
-          //   "aalglatte/album-02/ohne-dich/ohne dich (groenemeyer).mp3",
 
           audioFileUrl:
-            "aalglatte/album-01/251012 beppe - 12_10_2025, 18.03.mp3",
-          // coverImageUrl: "aalglatte/album-01/ritorno al futuro album@2x.png",
-
-          coverImageUrl: "aalglatte/album-06-strictly-Bb/SIMPLY Bb Album.jpg",
-          // coverImageUrl: "aalglatte/album-02/second thoughts album@2x.png",
-          // coverImageUrl: "aalglatte/album-05/AALGLATT Album.jpg",
+            "aalglatte/album-07-sensation/solo_noi 2026-11-28 1329.wav",
+          coverImageUrl:
+            "aalglatte/album-07-sensation/Sensation Nero Krueger Album.jpg",
+          songName: "Solo Noi",
+          songArtist: "NERO KRÜGER",
+          songDurationInSeconds: 3 * 60 + 37,
+          songNr: "Sensation",
 
           backgroundColor: COLOR_THEME.background,
           progressBarBackgroundColor: COLOR_THEME.progressBar.background,
@@ -116,13 +100,6 @@ export const RemotionRoot: React.FC = () => {
           // songNr: "Volume 03",
           // songNr: "Volume 03",
           // songNr: "Semplicemente.",
-
-          songName:
-            '<span style="font-size:70px; font-weight:500;">Backing Track G Minor</span><br/><span style="font-size:120px">11 April 2026</span>',
-          songArtist: "AAL G. LATTE",
-          songDurationInSeconds: 240 + 27,
-          songNr: "AALGLATT",
-
           // songName: "Ich Kanone Dich nicht Leben",
           // songArtist: "AAL G. LATTE",
           // songDurationInSeconds: 180 + 8,
