@@ -1395,6 +1395,43 @@ const WAGE_DEN_WAHNSINN = {
   },
 };
 
+const DU_IN_VELOURS = {
+  compositionId: "WideSingleSong2" as const,
+  ...colorsSensation,
+  audioOffsetInSeconds: 0,
+  audioFileUrl:
+    "aalglatte/album-07-sensation/du in velours 2026-12-05 1708.wav",
+  coverImageUrl:
+    "aalglatte/album-07-sensation/Sensation Nero Krueger Album.jpg",
+  backgroundImage: {
+    url: "aalglatte/album-07-sensation/Trumpet Player in Diagonal Light.png",
+    initialZoom: 1.1,
+    horizontalAmplitude: 20,
+    verticalAmplitude: 15,
+    cycleDurationInSeconds: 12,
+    phaseInRadians: 0,
+  },
+  songName: "Du in Velours",
+  songArtist: "NERO KRÜGER",
+  songDurationInSeconds: 5 * 60 + 16,
+  songNr: "Sensation",
+  visualizer: {
+    type: "spectrum" as const,
+    bassOverlay: true,
+    linesToDisplay: 80,
+    linesWidth: 12,
+    widthPercentage: 100,
+    mirrorWave: false,
+    numberOfSamples: "1024" as const,
+  },
+  songInfoStyle: {
+    offsetY: 375,
+    offsetX: 0,
+    zoom: 1.05,
+    shadow: true,
+  },
+};
+
 // ************************************************************************
 // THE PINCH - Selling Hope Buying Time
 // ************************************************************************
@@ -1758,6 +1795,7 @@ void NICH_EJAL;
 // album 7: sensation
 void SOLO_NOI;
 void WAGE_DEN_WAHNSINN;
+void DU_IN_VELOURS;
 
 // album: the pinch
 void PINCH_MIDDAY_MAURADERS;
@@ -1869,7 +1907,8 @@ const renders: any[] = [
   // album 7: sensation
   // *********************
   // SOLO_NOI,
-  WAGE_DEN_WAHNSINN,
+  // WAGE_DEN_WAHNSINN,
+  DU_IN_VELOURS,
 
   // *********************
   // THE PINCH
